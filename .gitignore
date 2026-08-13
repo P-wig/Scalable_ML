@@ -3,6 +3,9 @@ data/
 model/
 .gradio/
 
+# Environment variables
+.env
+
 # Python
 __pycache__/
 *.py[cod]
